@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1D4ED8,100:38BDF8&height=220&section=header&text=Dinesh%20Kumar%20Prajapat&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20Undergraduate%20%7C%20Full-Stack%20Developer&descSize=17&descAlignY=58"/>
 
 <a href="https://github.com/dkprajapat1">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Full-Stack+Web+Applications;Exploring+Backend+Engineering;Solving+Algorithmic+Problems+with+C%2B%2B;Open+to+SDE+Internship+Opportunities" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Full-Stack+Web+Applications;Exploring+Backend+Engineering;Contributing+to+Open+Source;Solving+Algorithmic+Problems+with+C%2B%2B;Open+to+SDE+Internship+Opportunities" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -30,6 +30,7 @@ database operations, and application architecture.
 - CGPA: 8.5/10
 - Solved 380+ DSA problems on LeetCode
 - Currently building Hostel Hub, a hostel booking platform
+- Contributing to open-source projects and technical documentation
 - Exploring backend engineering and system design fundamentals
 - Open to Software Development Engineering internships
 
@@ -77,6 +78,7 @@ management, room availability, and booking lifecycle automation.
 
 - 11 REST API endpoints and 3 Mongoose schemas.
 - JWT-protected APIs with middleware-based authorization.
+- Role-based access control for users, owners, and administrators.
 - Booking lifecycle with four booking states.
 - Atomic MongoDB operations using conditional updates and `$inc`
   to prevent room inventory underflow.
@@ -135,6 +137,39 @@ tasks, assignments, notes, and attendance.
 
 </div>
 
+## Open Source Contributions
+
+Contributing to open-source projects through technical documentation,
+framework-specific improvements, and collaborative development.
+
+### Agent.md — Next.js 16 Backend Standards
+
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs)
+![Documentation](https://img.shields.io/badge/Documentation-2563EB?style=flat-square)
+![Open Source](https://img.shields.io/badge/Open_Source-22C55E?style=flat-square)
+
+Updated backend engineering standards to align with Next.js 16
+conventions and official framework documentation.
+
+**Contribution Highlights**
+
+- Updated deprecated middleware conventions to `proxy.ts`.
+- Updated asynchronous request API guidelines.
+- Revised caching and Cache Components recommendations.
+- Clarified cache invalidation and revalidation strategies.
+- Improved runtime compatibility and security guidelines.
+- Updated Turbopack and environment variable recommendations.
+
+| Repository | Issue | Pull Request |
+| :--- | :---: | :---: |
+| [Agent.md](https://github.com/Aaditya1273/Agent.md) | [#31](https://github.com/Aaditya1273/Agent.md/issues/31) | [#38](https://github.com/Aaditya1273/Agent.md/pull/38) |
+
+<div align="center">
+
+[![View Pull Requests](https://img.shields.io/badge/View_All_Pull_Requests-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3Adkprajapat1)
+
+</div>
+
 ## Problem Solving & Achievements
 
 | Category | Achievement |
@@ -149,11 +184,11 @@ tasks, assignments, notes, and attendance.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dkprajapat1&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dkprajapat1&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true&show=prs_merged,prs_merged_percentage"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dkprajapat1&layout=compact&theme=github_dark&hide_border=true"/>
 
-<br/>
+<br/><br/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=dkprajapat1&theme=github-dark-blue&hide_border=true"/>
 
@@ -173,7 +208,8 @@ tasks, assignments, notes, and attendance.
 - Backend development and REST API architecture
 - Database consistency and concurrent operations
 - Authentication and authorization
-- System design fundamentals
+- Low-level design and system design fundamentals
+- Open-source contributions and collaborative software development
 
 ## Let's Connect
 
