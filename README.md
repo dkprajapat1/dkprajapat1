@@ -28,7 +28,7 @@ database operations, and application architecture.
 
 - B.Tech Computer Science (Core) | 2024–2028
 - CGPA: 8.5/10
-- Solved 380+ DSA problems on LeetCode
+- Solved 400+ DSA problems on LeetCode
 - Currently building Hostel Hub, a hostel booking platform
 - Contributing to open-source projects and technical documentation
 - Exploring backend engineering and system design fundamentals
@@ -174,7 +174,7 @@ conventions and official framework documentation.
 
 | Category | Achievement |
 | :--- | :--- |
-| Data Structures & Algorithms | 380+ problems solved on LeetCode |
+| Data Structures & Algorithms | 400+ problems solved on LeetCode |
 | Hackathon | Top 10 out of 150+ teams at Idea Spark 2.0 |
 | Academics | 8.5/10 CGPA |
 | Google Cloud | Career Launchpad — Computing Foundations |
